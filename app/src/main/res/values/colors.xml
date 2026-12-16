@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Colores institucionales UTEQ (verde y dorado del escudo) -->
+    <color name="uteq_green">#FF006B2D</color>
+    <color name="uteq_green_light">#FF8DC63F</color>
+    <color name="uteq_gold">#FFD4A90A</color>
+    <color name="uteq_gold_text">#FF9A7400</color>
+</resources>

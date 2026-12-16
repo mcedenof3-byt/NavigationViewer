@@ -1,0 +1,33 @@
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+    <fragment android:id="@+id/homeFragment"
+        android:name="com.example.naviview.homeFragment"
+        android:label="Inicio" />
+    <fragment android:id="@+id/clientesFragment"
+        android:name="com.example.naviview.clientesFragment"
+        android:label="Clientes">
+        <action android:id="@+id/action_clientes_to_detalle"
+            app:destination="@id/detalleFragment" />
+    </fragment>
+    <fragment android:id="@+id/productosFragment"
+        android:name="com.example.naviview.productosFragment"
+        android:label="Productos" />
+    <fragment android:id="@+id/noticiasFragment"
+        android:name="com.example.naviview.noticiasFragment"
+        android:label="Noticias UTEQ" />
+    <fragment android:id="@+id/revistasFragment"
+        android:name="com.example.naviview.revistasFragment"
+        android:label="Revistas UTEQ" />
+    <fragment android:id="@+id/videosFragment"
+        android:name="com.example.naviview.videosFragment"
+        android:label="Videos UTEQ" />
+    <fragment android:id="@+id/tiktokFragment"
+        android:name="com.example.naviview.tiktokFragment"
+        android:label="TikTok UTEQ" />
+    <fragment android:id="@+id/detalleFragment"
+        android:name="com.example.naviview.detallesFragment"
+        android:label="Detalle del cliente" />
+</navigation>
+

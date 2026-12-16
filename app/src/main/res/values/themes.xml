@@ -1,0 +1,16 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.NaviView" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your light theme here. -->
+        <item name="colorPrimary">@color/uteq_green</item>
+        <item name="colorSecondary">@color/uteq_gold</item>
+    </style>
+
+    <!-- Título de sección del menú lateral ("Redes sociales") -->
+    <style name="UTEQ.NavSubheader" parent="TextAppearance.Material3.TitleSmall">
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">15sp</item>
+    </style>
+
+    <style name="Theme.NaviView" parent="Base.Theme.NaviView" />
+</resources>
